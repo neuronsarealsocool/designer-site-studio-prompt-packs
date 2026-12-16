@@ -38,3 +38,7 @@ Use these references with the [Designer Site Studio agentic AI skill](https://gi
 
 
 Clothes Rack Showroom: `clothes-rack-showroom/2026-11-20`, independently authored full build prompt, approved corrected showroom still, portable source archive, and required source/Three.js/Outfit notices. The original reference video is not redistributed.
+
+[Kasumi Mountain Retreat](kasumi-mountain-retreat/2026-12-16/prompt.md) · [Live example](https://kasumi-mountain-retreat.neuronsarealsocool.chatgpt.site/) · [Runnable source](kasumi-mountain-retreat/2026-12-16/source.zip)
+
+Made with Nano Banana 3 via Replicate. Explore five scenes with separate desktop and mobile compositions, a gentle forest walk and sliding shoji screens.

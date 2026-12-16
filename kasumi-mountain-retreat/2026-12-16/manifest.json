@@ -1,0 +1,40 @@
+{
+  "title": "Kasumi Mountain Retreat",
+  "snapshot_date": "2026-12-16",
+  "kind": "Five-scene responsive ryokan with portable source",
+  "live_example": "https://kasumi-mountain-retreat.neuronsarealsocool.chatgpt.site/",
+  "model": "google/nano-banana-3",
+  "provider": "Replicate",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 9781,
+      "sha256": "7c3365814f17739eb1988659da2ddc1283c9e67b5e10344686c40359251a7cde"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1627,
+      "sha256": "0836ba6070fa618102e712fc26f439db2e1f5453940f305d2d0728725955699b"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 9112,
+      "sha256": "f8fa6a6de7c3005d6a0972483516916e9740098e3fd06246cd0bf2e69bd79864"
+    },
+    {
+      "path": "preview.webp",
+      "bytes": 2837038,
+      "sha256": "b6cc6c8fe9d958a86b827b12119c1be7e2412ea93fd79dfe9a9e3fec2c1c18aa"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 7132,
+      "sha256": "f60bcc1bcd73841c271a81a52dafd91d8c7cbceb1882151e26cf05f2f851d33e"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 15007238,
+      "sha256": "0e863a1284771145674ab6827642000957dcd29b12b4b037dbb3b66d3f1f6317"
+    }
+  ]
+}
