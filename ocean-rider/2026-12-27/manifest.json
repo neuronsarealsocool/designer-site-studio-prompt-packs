@@ -1,0 +1,37 @@
+{
+  "title": "Ocean Rider",
+  "snapshot_date": "2026-12-27",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 2803,
+      "sha256": "c3b7d1c2b6b1ac60f3c3c0a91141e688b17cf021b39f22af5728cee93e0a339c"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1479,
+      "sha256": "02b8e7d717555eefc80a7228131d9ea262b6d0d75cb7abbb9f4989d1c72b5e20"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 10258,
+      "sha256": "efb9ad8f08e951cd07d539af871f1a72ea5626de31616871fdfe1f76b79dcda0"
+    },
+    {
+      "path": "preview.webp",
+      "bytes": 80236,
+      "sha256": "1e7d5e8bd7356bdefade19bea1915c9c33bf32de331bfebdc8aca1e428f55878"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 9200,
+      "sha256": "7c5d8f1f920af77c9805c7e5408120e2278b49b3852e3c036144abfdfce2388f"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 1552123,
+      "sha256": "2806d2d5ab36efb38091ed1e006aaf70b2c846591e37a7f9b5c65ec0e2247a14"
+    }
+  ]
+}
