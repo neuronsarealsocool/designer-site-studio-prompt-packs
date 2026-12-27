@@ -1,0 +1,37 @@
+{
+  "title": "Pearl Hearing Studio",
+  "snapshot_date": "2026-12-28",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1732,
+      "sha256": "1c664ea46cb931a0ec7afe9456e85db862ce686fdda29b221fe2bf533b8c164c"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1716,
+      "sha256": "86057522f00b8839572b4d41eb8f6d6ac512d735bd97d1c4d59d5dd37ab2d2b1"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 10098,
+      "sha256": "0f55ea254d42adf778fe3a7af8d3fbc2215733d0ac1dc4b412843a3ba374c5d6"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 48050,
+      "sha256": "03d255fe2660cf7a7216abf60fb5e8803b357f8460b0ab3e4089de4c2b044270"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 6970,
+      "sha256": "6a27a35751f3fb041444c03a55c7b45caf7b178712069ffa2bab99e4054459d0"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 334387,
+      "sha256": "944231a23f6f69255aadc29ba66314a0ad9f2bf9b0a66a1546274412ea7e99ed"
+    }
+  ]
+}
