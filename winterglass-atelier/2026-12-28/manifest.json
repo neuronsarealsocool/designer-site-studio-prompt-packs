@@ -1,0 +1,37 @@
+{
+  "title": "Winterglass Atelier",
+  "snapshot_date": "2026-12-28",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 3076,
+      "sha256": "078345db7362bf2c957914f08cecf5664dcd0c43d3b4a15159c4a28b32cb7bf9"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1768,
+      "sha256": "f66a3ae691e8d70f3669268fa91de4f004287cc8f2da3c2c238e3f2696ca49f0"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 10400,
+      "sha256": "2bba7f93434fda03f445e45061916a5430f29d844f4d6bcf55f6dd76a33109b2"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 62761,
+      "sha256": "1a53a375ab7d60fe29868b48b95623abcdb5176729608cae71dbd1b036ee37fd"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3532,
+      "sha256": "bd5ce81d0a03abfe0e67549e92689d4a0bba787afa69aa77980e7bd976beb6d8"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 525039,
+      "sha256": "9cf9262abeec94b7991d455658725ab44fe515eefb534934695549f43aef7616"
+    }
+  ]
+}
