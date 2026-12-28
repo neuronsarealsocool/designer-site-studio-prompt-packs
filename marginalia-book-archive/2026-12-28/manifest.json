@@ -1,0 +1,37 @@
+{
+  "title": "Marginalia Book Archive",
+  "snapshot_date": "2026-12-28",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 6072,
+      "sha256": "d49b097ed5cde4bb3f89dbed171bde42c54242251080448a0857516d562073c9"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1740,
+      "sha256": "a10df5946769fe0c54c7413671b65b30c1641d25cd0091465236370db31f0660"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 14930,
+      "sha256": "055c106341fa92bb76eeae0c0f8e565e1b07b565e03e012319f2c7525f4c77b2"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 90774,
+      "sha256": "9a3325f3d62704802a11697a2979de156525943fc084f19f549ef882d4c2e64e"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 5404,
+      "sha256": "05be05555a4f63c7ce7ec8d3cf7c89a4664c6f28988de14b97f6c53e993c54db"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 1846347,
+      "sha256": "32d462ae3c4fe5a355730aa2842275797cf522b07dcffbaa1180aa2510b52bd8"
+    }
+  ]
+}
