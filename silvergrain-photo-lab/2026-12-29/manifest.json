@@ -1,0 +1,37 @@
+{
+  "title": "Silvergrain Photo Lab",
+  "snapshot_date": "2026-12-29",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 4413,
+      "sha256": "84508a9d3c0c41aca75464064ae966be6df03c93c3b0995b39863d8a748d4bbb"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1780,
+      "sha256": "a9385eaa3f305a54f152bb060cf4e5aa51a5a4f303a6ff266bd23325c2c1d42d"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 13733,
+      "sha256": "d39998ed6144bbbf4aa6b81515424c2133413f60ef21bffc13db45f8d8d04ba0"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 74582,
+      "sha256": "2ca82783e1c2dc31b41a0b405a2740528e1385b78f86822a4f44a2c26c966ea6"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 4519,
+      "sha256": "0d708adcab4cd1ad43979d837bc747104bfd12bc0798b8b328c84ecbee8222c7"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 1224621,
+      "sha256": "7c2a1ae2f00a779b3b24a06dddae0d9139e77b7cb224def9d02f8e54bfc5646d"
+    }
+  ]
+}
