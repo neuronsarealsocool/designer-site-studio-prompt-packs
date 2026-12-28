@@ -1,0 +1,37 @@
+{
+  "title": "Potting Shed Workwear",
+  "snapshot_date": "2026-12-28",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 4997,
+      "sha256": "71636472b138b22c0c57c343137872982266fde1b687c860b4f2cb90fac01671"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1781,
+      "sha256": "bf91bef03691901f3496aef97f7e0daf8fc83a0216f190d9efe1969ddb5d3ad0"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 4921,
+      "sha256": "783fa96508e3d7dfc0bf66f06ada68ad185aac1ae3ed976676cd72e131f7fd84"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 73556,
+      "sha256": "31ab8225e2c75ee7ff6cf3151c68bfe69068572a6866532eec5909d731ade02f"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 5393,
+      "sha256": "4ee0875131dea5512948c3454db3d8676d3a41c6392dcffd68eea36c59a716ac"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 11123288,
+      "sha256": "c3116d871da8aea81eb61ed774a66ca6f5b5d0b296d625fc42efb8dacc045e7a"
+    }
+  ]
+}
