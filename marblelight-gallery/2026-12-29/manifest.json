@@ -1,0 +1,37 @@
+{
+  "title": "Marblelight Gallery",
+  "snapshot_date": "2026-12-29",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 3762,
+      "sha256": "496b42dcbbee4161954e575f344979e13e377c7184335bbea160315a0d958a04"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1768,
+      "sha256": "47dd3f407f9e29c35ac56ee0d3f1c25002540c2063429ae32665a24df10cf386"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 5016,
+      "sha256": "d6edfaed26bc81f064940cdf0a92a751b5ff3acaf86e53510b7fbd69282d776a"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 204681,
+      "sha256": "1a2a9b252a7dcc076b420a7c0f27fa4f4c9d476f22e20f0838e38014bc1ffb83"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3942,
+      "sha256": "75ad1d206b7568a7f5accc0d93e42c758860cbc77d76e2c6f487fca3c23cfb2a"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 894002,
+      "sha256": "9bd31ed2a5fdf6c14df2b79466b33de8249112cf5ecb6430458e2be0832a47f4"
+    }
+  ]
+}
