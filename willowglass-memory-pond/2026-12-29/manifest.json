@@ -1,0 +1,37 @@
+{
+  "title": "Willowglass Memory Pond",
+  "snapshot_date": "2026-12-29",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 6971,
+      "sha256": "41b85e4e93b530d5f920305b51716180cd49b9d567eb3bab6ac8658a3079b938"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1848,
+      "sha256": "bf7f51ba77f003416bbe7fdb77ca2a5d8f3a27c34bd4b768a365cf554f526959"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 10477,
+      "sha256": "81e9c577b8926b051739dde2117ee895a910ed8bb8e4f6352bcf631da0599094"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 121800,
+      "sha256": "b3e24b264914a6a28d3c9cdc36fb40146d689ee12008b3d2a4803ade7d01e636"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 5950,
+      "sha256": "6b65ca36e93cfd54517e2dbfd0ccc02b25ff27b07d6c4b73681320995edc852e"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6172537,
+      "sha256": "343fa62f465a58b261f09cc6b01869349f614fecd4c000b6c80f42d1ed1fb5a7"
+    }
+  ]
+}
