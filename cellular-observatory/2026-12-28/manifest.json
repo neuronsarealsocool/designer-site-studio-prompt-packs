@@ -1,0 +1,37 @@
+{
+  "title": "Cellular Observatory",
+  "snapshot_date": "2026-12-28",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 2478,
+      "sha256": "ecfe560b89a9dfaef98f0e54e435c58bc71d9e8a9307ad36aecdab8f3c3236bd"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1747,
+      "sha256": "eca8ef479c0d6bf1db89d8174ecc3f6672e0e183783c2a15dbafbae41a11573a"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 10342,
+      "sha256": "a0c144b79486a811b763fb21b08c79fbc54eb4e1aa59b03c036d785924e79292"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 63706,
+      "sha256": "0c86876261d3148923f2831f6486fcbd72915bf7d4a3badc07177d761af99fa7"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3561,
+      "sha256": "1de54c5c3931ad6d6a60480c59b04221a933a639e8ba308c1122939b1756db39"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 553353,
+      "sha256": "c079b5c1c619670de1af8ab18bd602ebc61d5dee503d632565e95969b5b4884c"
+    }
+  ]
+}
