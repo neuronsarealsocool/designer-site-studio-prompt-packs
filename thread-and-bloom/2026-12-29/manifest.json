@@ -1,0 +1,37 @@
+{
+  "title": "Thread & Bloom",
+  "snapshot_date": "2026-12-29",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 5080,
+      "sha256": "fcec69939b6281f644cdbc4fa18c60bd370fcf73aa09c516c89c1cde0262054a"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1740,
+      "sha256": "4fab235eb3efef58a64eeb72d73ee3174dfe88d3a83f4b503eac632791b103e4"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 9256,
+      "sha256": "c11eff8e2c1d805a8de315246ff08dbc68bde93631a7b1dbedb265fc73bfd931"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 123713,
+      "sha256": "bc73e279a9a7f7518a389bc0ef226c559b7feb70328dd9fd0392f12853d785bb"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 5178,
+      "sha256": "035987c26365b667532364b2af23e549f9bf6a45bfd2285c7ae5fdd7e77e43b6"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 4037862,
+      "sha256": "85f76d6bdee27aaa6b0b7ab8b22eb9b860c7f114888a23a641e19c5a755ab49d"
+    }
+  ]
+}
