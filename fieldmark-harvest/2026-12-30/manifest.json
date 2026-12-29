@@ -1,0 +1,37 @@
+{
+  "title": "Fieldmark Harvest",
+  "snapshot_date": "2026-12-30",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1827,
+      "sha256": "1dbbaccd707752b582149266f7db3a938793dae7d160e7d2dddc3a372685c738"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1804,
+      "sha256": "1edbfc81ee229c3c729481035695a68a7726f97ba6892eeb9111c13acd2af3e1"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 365,
+      "sha256": "696f0681cb127a06c05b3a9e0ef078d7deacd1c14c27a1e35d420d7f2170daad"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 129899,
+      "sha256": "a93bf033e494a565f6663bb3f64439dec913821d483d000b5d60bf6d2e0b0809"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2641,
+      "sha256": "43856969ef79b24b545481bd678106c9772791a52a1b2156c12edb8d97274c83"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 14333,
+      "sha256": "75c92f356e559e53b512850df5214aef5e354791fff4b89606f9a1a6c3bef94a"
+    }
+  ]
+}
