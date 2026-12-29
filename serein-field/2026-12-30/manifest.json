@@ -1,0 +1,37 @@
+{
+  "title": "Serein Field",
+  "snapshot_date": "2026-12-30",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 3121,
+      "sha256": "c549bb2a99a1e2166d9164c7b09bed271046e55dc7edb498e27e66cfc0f4f34d"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1736,
+      "sha256": "d2736b42012fe3e2912ae189dde3d9cbb123f69ac5aec534341482a5c16b3738"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 367,
+      "sha256": "0daef01dbfac25b4c95cdba18462485fe90fe15d066b37ed65df7cbcf615901f"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 96459,
+      "sha256": "2e5a7cbfe36e474127acf69975ffdedeb4dec3f0f5726cdd7af76a98adb9d363"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3315,
+      "sha256": "8a867ebfaea9faf119777ab0d5ab0913f8745cfdab62092c540c0c938d70c255"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 16672,
+      "sha256": "9fbf83c0de44353a367756d73eb79effa1e9dd2e4d4abdc091468a328edba3a6"
+    }
+  ]
+}
