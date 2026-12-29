@@ -1,0 +1,37 @@
+{
+  "title": "Prismline Optics",
+  "snapshot_date": "2026-12-29",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 2759,
+      "sha256": "63c84be0eef5d932a55a56034394898117a306018c4866563f94aca294e50211"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1801,
+      "sha256": "84b2fd5d778ee9ebaca2f6516b5ef0eb731bf2679fcd5d9cbd7f65a70bb2741d"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 410,
+      "sha256": "2f270f0407fdf95dc17e6afe781ecafe4a4dcb36e92e7c779bf615a65b134f62"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 63411,
+      "sha256": "1963673b98102543e5ceeefd62309d2a89dd1d46a1f394d4863ede985b463e8d"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2788,
+      "sha256": "b5f1bd0630ebca3d27500d9f43bd7c1e5c6a6745c93f8ba6e0f16f2e961389bc"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 10459,
+      "sha256": "01b88d6d8c8320c6aa0a033fb7537445f8d67965c260bc1ccacea6ce68ec8258"
+    }
+  ]
+}
