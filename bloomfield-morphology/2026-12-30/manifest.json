@@ -1,0 +1,37 @@
+{
+  "title": "Bloomfield Morphology",
+  "snapshot_date": "2026-12-30",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1511,
+      "sha256": "8682d45f0d56e3652281db386df357171789da5acd4f7503ca7a6f65b9a96d95"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1872,
+      "sha256": "fb2f9b76064e3d30c8bd4ab24bae99375727c94559768b700a4e7258e0839d26"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 373,
+      "sha256": "d3f8d5d9c32f277043482e3cb39db5e9193827d2ab90c59b221791872b803e04"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 74623,
+      "sha256": "af6a491f3275f3a15332307752c4531ecdf52f0273d4393ca28b80e3f915e5f5"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3270,
+      "sha256": "a49697db454c56e8e2262d38c9cc88548892b4c6ea5f79b5c0289886c8f533a1"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 8560,
+      "sha256": "92bb7716adfa560afe03bb9f8bea6473b1141facbec7fc72b6e98cea0a820189"
+    }
+  ]
+}
