@@ -1,0 +1,37 @@
+{
+  "title": "Morrow Korea",
+  "snapshot_date": "2026-12-29",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 2725,
+      "sha256": "a394f592caa6ce99711ffd98304ca9cbd3346384315d60dee1e53945392cecb0"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1728,
+      "sha256": "abdd281c6805a86c28e431de0f8854d903162c2919be672c2afdea98d9ba4c8b"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 512,
+      "sha256": "84e58487605add214c26e2bc1f5602105f1fc29425cd68cdce611b207e790534"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 87851,
+      "sha256": "afd4e8937042ba506a1529e56ff168e56cc1367d7567b69efcf9d4deb516c32a"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2973,
+      "sha256": "03f09376bc6b11367fb6a57ef7e8c0cb1ff19d672a9a3a82904998e581a5b2c6"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 20298,
+      "sha256": "31b40b89b2f0158c0e196d45cda03a66ddbb25d7d80e42ef2ae2710315f94cd2"
+    }
+  ]
+}
