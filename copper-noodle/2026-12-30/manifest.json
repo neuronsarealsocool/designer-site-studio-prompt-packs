@@ -1,0 +1,37 @@
+{
+  "title": "Copper & Noodle",
+  "snapshot_date": "2026-12-30",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 3078,
+      "sha256": "819aae1724b4b09b0ba0e6e74586f65fa18436d794e2bc788b282adb67e057f0"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1745,
+      "sha256": "6d65e1e020bec547be0a8d183c4c2b121da8c24e0fef9b1f15d5a036277cc395"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 347,
+      "sha256": "835167ce2c59c4d2039ba37f9a3b80b9f2637313d392eb90f3951a045736ffe8"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 89874,
+      "sha256": "27105be3bd4ae39f85f49b6e4d220b4b3f9f86ecbe505efbd13a5b1a89476d17"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3321,
+      "sha256": "5c699177720c855c55589df4462777a611be02884c581a4077124fd88aa6e1ee"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 15456,
+      "sha256": "2ab09b7dc2daea4c74f58c7bf687938e70456e0f5be2b2decf839cc5ec4cf92b"
+    }
+  ]
+}
