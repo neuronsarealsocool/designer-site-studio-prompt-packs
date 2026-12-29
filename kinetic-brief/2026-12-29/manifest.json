@@ -1,0 +1,37 @@
+{
+  "title": "Kinetic Brief Studio",
+  "snapshot_date": "2026-12-29",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 4412,
+      "sha256": "e38d1ec993ef4d75cf94d3d993b3832e2408972c631afa9b78401423d1268c5a"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1726,
+      "sha256": "00a423bbdab5e54fdef1eeabd75403fadb5ee9115ebcc6c288da02f9accc71cc"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 488,
+      "sha256": "02b4d102c645325ef2be9cdf02c29dc029030abb458153a1208fee9052bd7112"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 108527,
+      "sha256": "d28719c82d4dfc4b9722b827a8241df087bbbac9f7f8fa13524f7ea63141e15c"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3412,
+      "sha256": "271fc7b6bd23d2cc0877229721c351961c1306c565c0f47f8ba11a10066d94f6"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 16407,
+      "sha256": "969a2be1768df88f3bea1b36c42eb6b199bbdd2d5c8e2253626a970d2cbfcef4"
+    }
+  ]
+}
