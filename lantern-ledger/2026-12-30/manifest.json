@@ -1,0 +1,37 @@
+{
+  "title": "Lantern Ledger",
+  "snapshot_date": "2026-12-30",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 2042,
+      "sha256": "f1a5e41cf30ade8c587a66073450ea16878e38b029281ebe36da4d236e69df73"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1721,
+      "sha256": "f8e569efce50fc7d349e6ccf1ccbaba7178e3320e71afaf0238d393f097182c9"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 313,
+      "sha256": "d5749185ec09e11fee29de8366efcb2693b0b0c22bbabcfbe4041e54ca54fb51"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 138000,
+      "sha256": "2dbfe46db3ea4b2edcec256a2b5456b3ba4d7ae9ffc699d04623c171a736bee6"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3099,
+      "sha256": "87f6e66711599cdc47842c23021ba80c326cbdc0919b57934ef6caae1a209cea"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 10718,
+      "sha256": "4dd6d53ae9febd4c7550d0a9930c7e88c3f1612d49d8dfbfb1e799727905c982"
+    }
+  ]
+}
