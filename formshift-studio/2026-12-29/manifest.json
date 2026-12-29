@@ -1,0 +1,37 @@
+{
+  "title": "Formshift Studio",
+  "snapshot_date": "2026-12-29",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 3369,
+      "sha256": "d057526298518836bd8c1f5e4d3c5123085fdf9a8a578c2bbcbc30c7635e9956"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1766,
+      "sha256": "61e03fe0797dcf328958d58327957620e1193f28241a6a17520d30dda4d98c63"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 407,
+      "sha256": "f961f5eae4d11ea8537eb1cc328a115f7aa158850e57c11c580e8ebbf7409261"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 87283,
+      "sha256": "aaf517ad8644f4af2c300cbd21bccd529797f614f794b6725fb42bd3f374a03f"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3107,
+      "sha256": "89dbfdd9725b3fab04c0117b9215b891b0598d187425fb98af1319974df0dc9b"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 11622,
+      "sha256": "42c36778c76197d857292e81f910e428f453493f9f18c4c9d41499b18efec510"
+    }
+  ]
+}
