@@ -1,0 +1,37 @@
+{
+  "title": "Emberform Lighting",
+  "snapshot_date": "2026-12-30",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 3126,
+      "sha256": "dd73fe409fdd59a7a3c6a698c9a9c7bee4fb556ec9f4ee5aa103ffbe8c2b9b57"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1794,
+      "sha256": "46b162ca15015e710fafdc5b01a6a5ee83afb6ff4deb1d3e98e3c2fc729b3017"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 360,
+      "sha256": "d691cab9d685b427c9534d93169b87c6110796bb44197509b2b032bc80bf8606"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 66409,
+      "sha256": "7b7f4e76311391baa9bee009665141e3549e666d00466c2f472a53ae67e8f13d"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3052,
+      "sha256": "614ab595aa3a5d70e8b0113afb29bcbf8552004ff0e8967d10b83cf9a0456f57"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 10303,
+      "sha256": "64e266549721ee85175fb060f017cb87d4e37b0734a0da2da7d30d28424e8be3"
+    }
+  ]
+}
