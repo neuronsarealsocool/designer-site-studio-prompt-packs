@@ -1,0 +1,37 @@
+{
+  "title": "Moss & Mill",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 2466,
+      "sha256": "724ce4b5f740c1341898c537d722fe9465f2c10f8e6a296771ef25bcadf3b5a3"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1796,
+      "sha256": "a7507d36c77aa824ff7de8a1bbabe52408c6f46f86463a6361c9b1a2772b00e2"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 307,
+      "sha256": "0bbb1b97904446326832794e2181331c67eded681b5714673c31f22cb763f8de"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 62101,
+      "sha256": "5c1a62f9e3abfbfcfec2dc6dcc9cd5839c9d081a4e01bb1dc651bb4797109fad"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2511,
+      "sha256": "da79e44d9a9fdac1815b390370be388da6bfc959680dbb9f1c6c5687ed51bada"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 10644,
+      "sha256": "5214ac549afb2b71bdfc174879e50d391311b1191fb4f895c88cf02d9ea214fa"
+    }
+  ]
+}
