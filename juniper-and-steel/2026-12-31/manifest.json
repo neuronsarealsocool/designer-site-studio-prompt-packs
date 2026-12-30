@@ -1,0 +1,37 @@
+{
+  "title": "Juniper & Steel",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 2194,
+      "sha256": "cc8bac99a251eb99a3d4d2b6127d32a9cad4bcc8b7fbb666e84743a585266459"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1856,
+      "sha256": "ef5bcc6af70e14eadd9c45ac9e4d16952d9a7ee0e6f680509afd2f90ee988ed5"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 326,
+      "sha256": "224cfcbd5dcea9bbe151a24bfbacfd82cd6f11b8861218b730c60f4076ffe3b4"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 79892,
+      "sha256": "d06b88213a7e38beef7804d21fca60106f28f4bf616c81c41c908f6a892aee9c"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2417,
+      "sha256": "6693ec46d0f136239be2b16df07bc4c4e832c0d774b7f0b41282a42f2d2049ca"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 10308,
+      "sha256": "16952fb80f90fa9967a2ea7cb2b52b0f4c637a78a8cfe5b48915cdd50f2aa998"
+    }
+  ]
+}
