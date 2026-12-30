@@ -1,0 +1,37 @@
+{
+  "title": "Tide & Still",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1116,
+      "sha256": "7eec900a3cda7ea5f2d5d721b2ae166186dcd1dedc28da2f76c9b7c9cf41c30f"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1800,
+      "sha256": "d6caf12e7bb9bf8d87e0cda82e7449c97eb496a34a804d0ff1271119425526ff"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 324,
+      "sha256": "839a98c1e6995fc1432847792439c6951cc0b8c6a0618902733b216699f33c09"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 83627,
+      "sha256": "dbe6d69d550e8712bdae9a94983b8ec3feebe7a01362d766818c40c68def229a"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3150,
+      "sha256": "3dcc86aaa1ba24b40f433a308aa8d61d2abdbc309f7d27d1ea1f201b8d85e389"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 7783,
+      "sha256": "db4cadd9fc2a395c102dc6559efadcbb7c75f2a6422de3149cf8b9e594060c2d"
+    }
+  ]
+}
