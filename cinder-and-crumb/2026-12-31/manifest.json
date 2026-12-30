@@ -1,0 +1,37 @@
+{
+  "title": "Cinder & Crumb",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 2822,
+      "sha256": "44e07e4a50572ce6a227a9e3395e2ccbcb8760c9147b424f9e3efd39542f3f3f"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1812,
+      "sha256": "bf2626544f1ebbd8bad898746bab645192d77cc61f58a7b461649b6f7ecc6785"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 342,
+      "sha256": "b48356d242a69ebfb9fabe7aa8c064e82ea9dca5254e395c6ec6ce2107068c1b"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 73960,
+      "sha256": "46922212ee11e019d3e816c3bc385bbeb2e7403a4d5265f82b986831e150abfe"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2787,
+      "sha256": "2b5c597423b4ed46bcbbabc0660238b721ee1593fa8ee5f692cbe1efba5d36af"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 9587,
+      "sha256": "686109c81fc8e3a98526ddb8867d2fd9cf0c07edb7f2811fdb456e8f4643a638"
+    }
+  ]
+}
