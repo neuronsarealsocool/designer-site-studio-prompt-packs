@@ -1,0 +1,37 @@
+{
+  "title": "Amberfield",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1483,
+      "sha256": "c8d14fd09c6f655c7a09910cc64ee226487dfc9bb37f438802e34651fd0c99e4"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1823,
+      "sha256": "b411508657abd646c71361d2474491f089f81be8dfa77ec5889039a687fb7a6c"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 307,
+      "sha256": "444bde1891d9da729db9e0549a354f38e1c382a975b762ec2903b8a8fa61b6aa"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 95913,
+      "sha256": "77216a32ce7905963937370df192a8ee6a49d761efadd7da61babb209a1bbd77"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2409,
+      "sha256": "966612e0fe4c5f9b55b9b0d8084433757aa4d8dd4a84c8843c4ef0be3d84b4bc"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 7775,
+      "sha256": "8a579e8904cdb3f040172aa53561a9c255fbeb8c1e86454e7a11a7b3fd8c36f0"
+    }
+  ]
+}
