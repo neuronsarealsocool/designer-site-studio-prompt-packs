@@ -1,0 +1,37 @@
+{
+  "title": "Harborline Cargo",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1062,
+      "sha256": "65041d53d0267759854769c7ec3bd3df60e5bca8c7cbcf63c515616bd7531cb3"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1746,
+      "sha256": "216398467c004e9d1399b31f8fe3d944e9f4db2e36fa0562105ba033d4204ab3"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 449,
+      "sha256": "ac3eb34d0f71376ea07e366d8f14a6e97f8b22d02bc2da0eddf2ff06814a85fd"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 114727,
+      "sha256": "e456e53ca0aac3af5502903d917d7e0840e3056a721859a9112878d44040a240"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2078,
+      "sha256": "d9ba94003822915a25094d245278477f2077cea745597733dfebdf43252b3d26"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6549,
+      "sha256": "1e044aa3c462ac03c8908c86eac965f58186599983727b0a04d6c76b69020b87"
+    }
+  ]
+}
