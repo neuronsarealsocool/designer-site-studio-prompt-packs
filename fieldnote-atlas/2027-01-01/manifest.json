@@ -1,0 +1,37 @@
+{
+  "title": "Fieldnote Atlas",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1040,
+      "sha256": "d01a335400e5ec2b2185d83803c52935ee41605037272ef53038639279e5588d"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1671,
+      "sha256": "6c9d28132d1b8d618c2f559d9249761246784ecfee9604b8e9f3a126537e098b"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 390,
+      "sha256": "cf84f6860d48fedc97cd3f1268553471da849626f361c265f2f144de81c32a12"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 110881,
+      "sha256": "3b8722fe438d80a2b7a18ea72c05824511077820afe6dd86f61ebac40dc0393b"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2035,
+      "sha256": "8ea5bbc3a22795967b70cfb075755e6717fb7a2f0f6a1a1463de8b7e2255cbd0"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5737,
+      "sha256": "9cca6b6d005d7a2398f738f51fa8b250aefeb1df0205cc7a41d86a21054c7961"
+    }
+  ]
+}
