@@ -1,0 +1,37 @@
+{
+  "title": "Kinetic Kiln",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1059,
+      "sha256": "7343f3a692236cc07a4720ee39d20616e2a7c2fdca44ac535460f53061891e95"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1700,
+      "sha256": "87aca58bc3929f5193fe16fc6370af2fa1a19ead81ab451ea773ac9907f06287"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 252,
+      "sha256": "14b2a03c79694320895e980de36c9847e0685c94a3129bffad1a6f353993d3d1"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 118741,
+      "sha256": "4a793754a771706bdd0f76a40fda2a051aef354365a5fb34c9a088fbc40f9ea5"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2170,
+      "sha256": "2c457e4049b57e4e570f219c4c96fdccb086988c9b526387f8fdcff85e349124"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6333,
+      "sha256": "cce2c61f6f5f19dc865cec3e7d1c41142300aefc63650bea1def06c39c5820ed"
+    }
+  ]
+}
