@@ -1,0 +1,37 @@
+{
+  "title": "Winter Letterhouse",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1055,
+      "sha256": "d8fcf8990306735904cc9a50a26fd3e67aeaa67e5144a0e1b7d635924f44156f"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1720,
+      "sha256": "94706c27ae3bcb5e8677f6d1293d92a5c5d37ff8189c58264aa7345f09daa381"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 442,
+      "sha256": "534e227de0e77bac7b26e90594db2b41970f5ae10dac1dff3ef48b5a0f2755ac"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 109856,
+      "sha256": "27e5259d893d30af559385279efb05991b5264c63adce42b06ad1ba5d926bd0c"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 3441,
+      "sha256": "e51f4d37b802a71f7047ad85105fe3502f193efc8994aee9c97cc31ff1ab4e58"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 10588,
+      "sha256": "d9339d1b02559204a41ce81d8316da4a0962ab8cfbb3bab1b1612bb7dfea1230"
+    }
+  ]
+}
