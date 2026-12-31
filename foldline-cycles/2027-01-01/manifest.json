@@ -1,0 +1,37 @@
+{
+  "title": "Foldline Cycles",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1057,
+      "sha256": "9a78e08dc0be11be03dd2300d9037364d99a1c4cf0a6c859166107474b76614d"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1727,
+      "sha256": "ccbe8adcb26b91e081553f0bba8dd158908a732a8daa7b207bde05d6d2979681"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 303,
+      "sha256": "6df7d6bfa3f4bec10bfb76f0db10e639ac3d27895c496cf598d2c4bc53d41fec"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 134988,
+      "sha256": "803ef8ae591b8d54f306286e7fe1921797d4764b701b45da3040ee1767c8beaf"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2368,
+      "sha256": "cc9d98b2b985423cffd7b28c29735f9a6874ba859168b787ddf89db7ffe3b13c"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6347,
+      "sha256": "24ebc6e78ac59fa65135f74b9fe093cef353a72614f0c1ccad5ad8040ca56632"
+    }
+  ]
+}
