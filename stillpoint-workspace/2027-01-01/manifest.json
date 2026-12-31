@@ -1,0 +1,37 @@
+{
+  "title": "Stillpoint Workspace",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1043,
+      "sha256": "1cccf03045f1873afeca9ebb16b799a51bd05e100105fdb3fd6eb39f2d34f6bc"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1700,
+      "sha256": "e185ec5d69ce31f6bc60bca5b6e8d2f8b89824d73aaab6a5c2505f889391d176"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 401,
+      "sha256": "25444be809116b707df18bdb29c6507091ce8859c7a8eaa64dcbe98ca825ddc0"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 106206,
+      "sha256": "8d2271484489a82bc0a029478d09fde13bf9ef2f393a054071d365e531fa6b87"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1731,
+      "sha256": "55e6d8d0957af001e0abb5819e62a445d6e5f59725ae77ab0a777931b730f6a1"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5348,
+      "sha256": "0a44518b266ff93852fd21d800f38427e818dff33b0def0e5a59626b18d8ca30"
+    }
+  ]
+}
