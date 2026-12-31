@@ -1,0 +1,37 @@
+{
+  "title": "Spritz Signal",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1056,
+      "sha256": "f7e4015711a97d28daab2388444cceb653ad487bf4e633e51b73ae99b92f7576"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1718,
+      "sha256": "a3d6f3452d6d18a0d4b74dc4e10b7b4e38fd0e0f7d9921775a9877edacf3656d"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 409,
+      "sha256": "a785e695b7e7a9827cb2d7e65ef586df465d6c162bbb0db6ef750a4b4d4f6d94"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 151114,
+      "sha256": "d1c2ec779dcd6ec424f784a1cf9c5ee0cfb25a1e3c67d1beb22c1c8b30eb7adf"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2936,
+      "sha256": "bc62110b9f3994440dcebdef63849f81064ceb5d5dbc9529a41f393749e5d4b7"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 9197,
+      "sha256": "6b4dfb6157eb2751ef01e37ee67121733f3996779e95d84cbdd6412cb2dfa857"
+    }
+  ]
+}
