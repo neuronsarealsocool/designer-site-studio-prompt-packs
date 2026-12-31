@@ -1,0 +1,37 @@
+{
+  "title": "Flowmark Ledger",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1076,
+      "sha256": "8571c60272c5ee7a3645ed55f8a709a858270c75399f931540334c3d4f500408"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1718,
+      "sha256": "863b1dab5b40053e221c6c4816f7828b69a672074b8d13771a16362e34be9cd1"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 356,
+      "sha256": "c5e99b29f407c5b0d49f5d4b62d68c75828b17e21fd2802db5ecc405a83eb8de"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 97664,
+      "sha256": "81b9e9c6bcd31c6c1727f10f105ef83789ca52775ce5f006853355296d303532"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1686,
+      "sha256": "4eed3d533460fd8c998e847bbdc198d254045f8c2ff966e85d13ecddbd79ce19"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5722,
+      "sha256": "5cbaec278dd6e203efb0cc3bbda2b7f9794c6c612e8126db20a4f1ea2fa2a827"
+    }
+  ]
+}
