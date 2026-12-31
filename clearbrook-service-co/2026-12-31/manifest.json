@@ -1,0 +1,37 @@
+{
+  "title": "Clearbrook Service Co.",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1141,
+      "sha256": "ad8557b3d9eae2dddd251b32a2bed58e94a2ad47e2343048feee8f83ae9ff6c9"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1827,
+      "sha256": "5c5f2cf8acef391bd4aa4cff32ddedd84d078296513b23eb1de147b3486aa52c"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 507,
+      "sha256": "e67dfa8b521475d3bb96560f12fd2f320c87ac04caa39cbe96fbf814e35e1e27"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 139447,
+      "sha256": "3b7abbb93b12b9510e29fc514ca6df672ee0f72d842a8cff74b4a2605e4d65b1"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2739,
+      "sha256": "2b4e9d63dd8a96a6820082bb8fea83e12cf79e18e709b2c114c7caab9d990d1b"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 8554,
+      "sha256": "3e94485e50c14139883dc1381f61a21f4c6f3670d56a77b4447ef7d550821f3c"
+    }
+  ]
+}
