@@ -1,0 +1,37 @@
+{
+  "title": "Strata Object Lab",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1047,
+      "sha256": "61f3b1fc43404902c6bf9a1fd960ce62e5e4bb37597e3ef564cea67767698c85"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1705,
+      "sha256": "949fb4ed42a1bcf12bd63bc17b5b1acfafd13fe2c1d44c5bc3892daab4131c84"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 331,
+      "sha256": "db3831424f80cf953e1c472d2b81048da9c76dbad8ab92d3d988c2322efc9c81"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 100893,
+      "sha256": "0decf83f9be04310e0f4f2c886056e14fdf0534d70f493f8fcb0cb0286eff66e"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2114,
+      "sha256": "f5f54ce9279323b84829159ee67ffb121139b53e388f54bc1a8df317cfb369c1"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5368,
+      "sha256": "5057da4511225f320ebce089c559c5aab852c4620ebe6a62c7f0058d726b2b78"
+    }
+  ]
+}
