@@ -1,0 +1,37 @@
+{
+  "title": "Opal Motion Desk",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1046,
+      "sha256": "35fc80e75742e3fd7165a55bdd48c5ac8f0ae5cb183131876e146cb080645ce5"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1712,
+      "sha256": "0b3f067d5669adad62494a807515fd7b2955702f21eec4114b77bd35e854da42"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 486,
+      "sha256": "d778964efe338cad37138849c0a5979ce175e34912f096523b19f9204bb4a6eb"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 120633,
+      "sha256": "fd8c7e5bf34d9ad929a12ebb2aca5870cdffa50307d529fbe2db85a4c263f296"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1828,
+      "sha256": "83083d8391781d708dcca697d8236f61698a0a3764669817985d5ea4683aa283"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5521,
+      "sha256": "22ad18bb490c2c864e0a246a351381f9503edef68154be6f48936de4fc2d8063"
+    }
+  ]
+}
