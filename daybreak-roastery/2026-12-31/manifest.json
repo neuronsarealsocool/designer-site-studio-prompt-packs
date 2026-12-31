@@ -1,0 +1,37 @@
+{
+  "title": "Daybreak Roastery",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1089,
+      "sha256": "6bf91b01e46b6d8cba13e9e1be62359d16a5652e258b4ba5a67d398cf0fc46f4"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1762,
+      "sha256": "0d66936ab0c5221ba5aa76377e3245ebeeff4b14b2d4475825a1287704ce8913"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 441,
+      "sha256": "b025c0fb7c30efd84b52ba8daf820f705b22eacb3a1bdb3ca77f75ec7812790d"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 97319,
+      "sha256": "5e538653d1dfd86e368689205d3d6f889690837853a01286260b50b5cf79ca9d"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2625,
+      "sha256": "9fde4b62b5a12c1938b9870bece44260b92723a5e29f1f099890a59263f13b76"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 8562,
+      "sha256": "8672c56d71d16090d6b8efb32ef8304e4313cdf8a2f3b180a1f2a3a8fe0231e0"
+    }
+  ]
+}
