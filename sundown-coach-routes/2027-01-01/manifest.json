@@ -1,0 +1,37 @@
+{
+  "title": "Sundown Coach Routes",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1059,
+      "sha256": "be929028b7a311c25d8f6388712bb285112c123ce52965d8f9d77d3f19192494"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1742,
+      "sha256": "aa714eed9963e0dd8f595eb45869ee48c8ccffa232df291e76f30907dfd1764f"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 349,
+      "sha256": "a94a6cb991e69195d8cc0f8ab44d9d1b8c8a89027d34e757a0fbca449c02ddda"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 123834,
+      "sha256": "3e58548378fb4d6237f1dc2ec90a0765378189e636e1cdc712a5e331c19bc8ab"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2257,
+      "sha256": "41a4808c46488a9eae399f5d8bba71a25d1a75c425a5ce38122c922b951c63c0"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6889,
+      "sha256": "9cfe4eca7525bf834bc2ffbd17d4bca4a4db1a3ef281a279c601e1bde48f6549"
+    }
+  ]
+}
