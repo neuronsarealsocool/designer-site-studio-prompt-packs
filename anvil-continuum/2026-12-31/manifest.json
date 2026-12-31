@@ -1,0 +1,37 @@
+{
+  "title": "Anvil Continuum",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1067,
+      "sha256": "533f461d6fc4a7bed0cf8764e1c95f44f28ef9babfaef3365d590c088086475e"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1710,
+      "sha256": "26b2458e37ffe871fcde64840070d1bd44f03ce257950c52198f2170c0fa7695"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 323,
+      "sha256": "51d6eb0ab359e4d8def3da696e4c45201fa3cfc3ac3b91be9cfb04ad0568a243"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 94822,
+      "sha256": "688617c634275b429ce3fb17c0b334c3fc15c1f729af4128aaca6cf0d156539b"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1951,
+      "sha256": "d0eb29045bc0d0ca90dc6ede595660634d4e77cbe422997f3a5be6aaa20d1b6e"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5751,
+      "sha256": "551553207e01b517dfa081f1d9a94bdfe83c020c3fe97cd3d63fe1a572d03c2c"
+    }
+  ]
+}
