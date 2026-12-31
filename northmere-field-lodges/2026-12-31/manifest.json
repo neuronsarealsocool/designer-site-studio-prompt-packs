@@ -1,0 +1,37 @@
+{
+  "title": "Northmere Field Lodges",
+  "snapshot_date": "2026-12-31",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1094,
+      "sha256": "d48398af4693b45e62714149bf5a0467b9c593e979a6be95bf60e1448aebe34a"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1790,
+      "sha256": "4ff8a43d7f8987ee478cc118a61f80df2de3d0b4ea294715d827d2e5fd51f8c0"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 331,
+      "sha256": "dbde1b4bc70393775bf3f3261605c33a84880e43a78eac7ad94d237f44de14f4"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 99071,
+      "sha256": "40b6ebb5d20611b44d5301aa51b3dd82eec82df0da0fcfda0a58993a07bc4bb5"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2486,
+      "sha256": "b411ffbc1b9cb5afb9d1056cd115aebedc01d795f8382400b1eeccd39960218e"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 7163,
+      "sha256": "b1303cc7f5996242ef7920dd1198e69b2878ff43cc98493a5717079272800487"
+    }
+  ]
+}
