@@ -1,0 +1,37 @@
+{
+  "title": "Pebble Desk Pal",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1032,
+      "sha256": "a5ff335e44b56189c7266b3d63aa5b50f52c5deecc15c335802aed68640de7e2"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1642,
+      "sha256": "b7348282ac100f0e847c184d865a805408d09a9220943d521e07b92e0c3f2948"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 288,
+      "sha256": "b70ad53a81cad26e456a8e253d59afbda320a815dc1d9adc288c1f88b2eb76c6"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 83949,
+      "sha256": "70af6524ff43b7f524728b21e626b2f26eb0dfb576a9076773427821924f4988"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2191,
+      "sha256": "a3b1faf1a19d86deb951056e2be77d3bfa61a1658e6d275e0a423de48d559800"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 4688,
+      "sha256": "d8d4b98d18cc55b17459b41dd1931bed99e70e5b8dc9115e83ad2c83c092906e"
+    }
+  ]
+}
