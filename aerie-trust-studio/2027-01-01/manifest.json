@@ -1,0 +1,37 @@
+{
+  "title": "Aerie Trust Studio",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1037,
+      "sha256": "85c4e2928124841867f6900fbee8408f41253556c0e60f7a52f193f4ada68ad4"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1699,
+      "sha256": "1c69787b43880e455a4e46fcc0b40b5c4a03ab5256a559772b15da63a40c4c95"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 309,
+      "sha256": "acd9f50389fc253d8185704647144280aa83d68067fbcdfbebd422fec4d339ab"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 110835,
+      "sha256": "3d11c1882e19a51c2b2919a4fb1049227f563374c8828fc80cfb9e592b23125d"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1769,
+      "sha256": "a02280aabdf157deda465498c96ccd7b925f66371600e26756488bc4ac721ff4"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5518,
+      "sha256": "89507e656c085f0d20d229de279974db6b649d5f3aeda5735f59af5eaa449e45"
+    }
+  ]
+}
