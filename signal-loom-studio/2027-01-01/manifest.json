@@ -1,0 +1,37 @@
+{
+  "title": "Signal Loom Studio",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1034,
+      "sha256": "576fcf7f6be3b7f30b2903124aa1df38b613f91def300a35ed34ba72ebd95624"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1682,
+      "sha256": "1e4ee2e351001907aedd0667552ec9df2cac93c8a541f31f06bee3a61d12ab1b"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 337,
+      "sha256": "5c879036a951ed3dc12536ebc7cd1b6cbb7166dd21267d5fc6bdae11f20f94cc"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 162168,
+      "sha256": "ce8f25614f21ff953ab21cb9e60519725b4f5e34f18e236a6e924dc2fdb2a1f4"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1868,
+      "sha256": "26f18100da469802b084f7ff3b15ac14dcbc980643ae6a6c4282abfedc2438de"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 4680,
+      "sha256": "647c07e2382ee167261a21392b53322210ed18f5b852b013ff00611619235553"
+    }
+  ]
+}
