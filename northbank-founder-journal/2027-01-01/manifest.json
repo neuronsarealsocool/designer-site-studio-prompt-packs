@@ -1,0 +1,37 @@
+{
+  "title": "Northbank Founder Journal",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1073,
+      "sha256": "e737a3e012f9766542b34b76e325258219e7670ccaf0ea267b3c3f003063f7d6"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1768,
+      "sha256": "6c71ed25c956ba84ceb378b2197bb096bc55fd6c0e8dfb5dc35595541bc0d01e"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 296,
+      "sha256": "0524a7cd85ced90b25deb884b44048807f101c663911901835e4f19e5e9ca537"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 88715,
+      "sha256": "177b1c08a22fa79876c67d83b02b151dee88c72c7be721cbc6b6364a6c5461b5"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1873,
+      "sha256": "07046d4261bb9d549ffe9afbbed22b266d15f22b4742b63c5b6f84a02dfad342"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5440,
+      "sha256": "a2a91982277bafadacd9374c713fa43b4ab9a53c01fd239be37b2494047359d1"
+    }
+  ]
+}
