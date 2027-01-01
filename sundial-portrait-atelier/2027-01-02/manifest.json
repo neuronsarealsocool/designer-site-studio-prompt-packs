@@ -1,0 +1,37 @@
+{
+  "title": "Sundial Portrait Atelier",
+  "snapshot_date": "2027-01-02",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1040,
+      "sha256": "7de9c1bad676b36ec45c09404b3aa05cadd1d12f07fa87a3cb6d50b2434e8ce0"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1708,
+      "sha256": "3fc35ad871e5e7376f8ff33e559cff384c1accaf7c68f27bb7e39fdfa3c916a0"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 272,
+      "sha256": "d0ca789d8fa75f8c23344e1f468d15df20cf27d9ebad8add06794f17155ef836"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 111283,
+      "sha256": "a93cb882bb7c218569ddfd3f340e67222c076e5f45d170fdbb44480fef4684ed"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2357,
+      "sha256": "d5250db74d34078cbe1c858f06333a3e674878eea1406dc0823b95efb95fe211"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5330,
+      "sha256": "5f3f22bbac2660394f39867cac04e16f8f6f53de33974089cd7f7a4ab7468684"
+    }
+  ]
+}
