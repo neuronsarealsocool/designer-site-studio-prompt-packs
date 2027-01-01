@@ -1,0 +1,37 @@
+{
+  "title": "Lingo Fern Academy",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1043,
+      "sha256": "821831697a82fb676bfd035b1c41e4c2bc8840ec0fbfbec2fda05407813eb2d0"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1715,
+      "sha256": "4b21e59668ace806fcbb4ca47bf6b02b6aba37117acd900da47e95e1ec94fef1"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 496,
+      "sha256": "32b1506271d3d419397b6672ce08e779c38b6aa7374be153fea5141643903034"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 106802,
+      "sha256": "4ffd1bd3c84122e23e1ab5d351a7c2631bd266dbbd46a5abf8b68c3c3a52e65e"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1988,
+      "sha256": "b6103978120a035421f3e7d8d62635d3c4602347d03f6d6b6ae810ae7f113bd0"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5489,
+      "sha256": "1acd82fe9a1c4860733c112a3ef56f53d257f0fdef802e2bad16226f4892262d"
+    }
+  ]
+}
