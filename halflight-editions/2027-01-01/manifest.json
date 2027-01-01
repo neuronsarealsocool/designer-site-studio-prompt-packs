@@ -1,0 +1,37 @@
+{
+  "title": "Halflight Editions",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1046,
+      "sha256": "0f85e9d6699a05880006887055662461a08c623dab3ac18999774ca976c6eeab"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1713,
+      "sha256": "31b7d0c8ba4cc4b55d67ec6ad14a2ca3a9159c3f693616114f6e47abea980a07"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 294,
+      "sha256": "f246c61b4d4c559653dea06a0c4e1025e51f776bf5abce4c8bf031b5714a0cb6"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 162069,
+      "sha256": "b015bf43a5478f653e2eac98fe45c147ff5ef63317e1d19c06c81d910e1f355a"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1747,
+      "sha256": "316cd23b62583a9f38c622fd711dcf46a6f4ab53c087a365ee88c30bf72c3d52"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 4841,
+      "sha256": "c01c150c9ca262cda67b2b90e8ab6439bba6525528be98f05c2c823b2cd9bfab"
+    }
+  ]
+}
