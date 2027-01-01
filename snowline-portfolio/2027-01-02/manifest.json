@@ -1,0 +1,37 @@
+{
+  "title": "Snowline Portfolio",
+  "snapshot_date": "2027-01-02",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1039,
+      "sha256": "2f78a29f1407dcbb5c2868d482a239cf2e83435a3a3d9a366448649ecd4acdb4"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1695,
+      "sha256": "057cf9318a2562791aaf51f429fcb1490aa43e9d943a5deed42a14b4c66fb350"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 420,
+      "sha256": "16675d26ae347b22381f2379b78e25282766ab9647f87068f037dcfe13b5b265"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 105771,
+      "sha256": "223114d0243e6e325b5dbec610d0723661e1c426eb92502f952e80d0448a0947"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2249,
+      "sha256": "ef2b74351f5bc897abf8f2b4cd1a8b4ffe74d17e2a740d9ad8b469ed1c9ea32d"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 7792,
+      "sha256": "04f0c5bcf55ef9490ef6a6f56bc5258dc5c4703f0e7ab33b0f0decb6ddcf56ba"
+    }
+  ]
+}
