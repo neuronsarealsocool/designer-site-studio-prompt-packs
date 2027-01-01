@@ -1,0 +1,37 @@
+{
+  "title": "Longlight Shot Lab",
+  "snapshot_date": "2027-01-02",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1056,
+      "sha256": "c656c681e97234c0639832493cf4bc7d066866ca035c991b82613db5e3e3ccff"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1726,
+      "sha256": "973bcd8ef644414015392f25708263203fba58ae34db1bdd6d8feb76c3ff0ed2"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 304,
+      "sha256": "e047be519127e6a4190e33c30703400ee0b6be7114e2d258358fa00cb8633db7"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 122301,
+      "sha256": "a11b1c3ba9cef616b9fb520c65d2a1f3e69f632039dfc43b35285e648748baa0"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2221,
+      "sha256": "3fc0185ac22eaaf5fe61b4ac76d3599e92b037ecf0524351327e6800c1708a5e"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6181,
+      "sha256": "607ca14a43a1731f0be1d7081df1fcfaf7b50deae355b408e549fb12b04c6d8f"
+    }
+  ]
+}
