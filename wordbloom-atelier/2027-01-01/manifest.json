@@ -1,0 +1,37 @@
+{
+  "title": "Wordbloom Atelier",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1018,
+      "sha256": "96dcf56976161fc4527713c4321a0d287925de605e11ce3d7022b122269cc3c6"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1684,
+      "sha256": "eadd797ab229a25063402a8095031a7641854893bd61ddc79e18afa40753a13d"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 264,
+      "sha256": "825487a3088399f628866d89847ab38fb68af2284cbde1f6c44a7ada204116dc"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 98755,
+      "sha256": "649d562604e5012508af269dced272f5683bd28a15af4ae42442d0cd598027dc"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1693,
+      "sha256": "8e6a59d0ab9821c99c4cd94883329aea26d36710e8fb5ca53c25326bb3fabad2"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 4184,
+      "sha256": "5b9a2915e354bb41c09ec2186cdc8e82f9cf7c28f005e430258ad528b037dd8b"
+    }
+  ]
+}
