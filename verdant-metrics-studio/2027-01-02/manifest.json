@@ -1,0 +1,37 @@
+{
+  "title": "Verdant Metrics Studio",
+  "snapshot_date": "2027-01-02",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1054,
+      "sha256": "19ac55a7bfbce34a597a3396e8937cc0fad3cfb504fe0f0633e8eadf905d8029"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1734,
+      "sha256": "6c48d72f971eb0b0a3c78bbc6753208fa753a3394e3d697d9ef256e121341fff"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 271,
+      "sha256": "61c6fa7eacb77a2c30d4587a881cbdc7771b5129e3e1f7cf3616cf05f07fbf9e"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 98098,
+      "sha256": "dcb1ab58018facefe77ee501794407e41dd2d3816798a72250c24d9b228d9b09"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1869,
+      "sha256": "2156c59fc921ca4732d0b33c924b2912c70f3bd56668da0999f39ced61878f7c"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5543,
+      "sha256": "3a9293d3689ff5cbfcd618af9e8159f41fb8d36b91e49e02eaedad4ad210829d"
+    }
+  ]
+}
