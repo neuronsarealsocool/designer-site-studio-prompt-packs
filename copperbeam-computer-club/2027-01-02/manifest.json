@@ -1,0 +1,37 @@
+{
+  "title": "Copperbeam Computer Club",
+  "snapshot_date": "2027-01-02",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1089,
+      "sha256": "50ba7a0f668ff8df1653d175bb366347c3edc338a925256fa96bdb4572b8a703"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1772,
+      "sha256": "eac1ef357db5f3aa41e3b7da7f7ce335b706caf803ae921601008cca81737348"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 306,
+      "sha256": "b8f5a46b04168a48d8f16b47b081197f4c3b20ab40ea93dff7c13574f60dbe3f"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 133425,
+      "sha256": "7a642649ec028d3b517f11e8f9df838b3adcf13509f2fa85d6dd54a93efff88b"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1953,
+      "sha256": "b964bc0b726ebc03433d2c16bbb916e5a0be242b0c09c9926a784f8c40f722f8"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5444,
+      "sha256": "4cea7339f89b97c855cb42ab34b5b764e062e2f71e2cd63422963bbea639d8f7"
+    }
+  ]
+}
