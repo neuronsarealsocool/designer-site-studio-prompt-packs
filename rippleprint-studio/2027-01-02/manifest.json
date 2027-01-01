@@ -1,0 +1,37 @@
+{
+  "title": "Rippleprint Studio",
+  "snapshot_date": "2027-01-02",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1064,
+      "sha256": "1d5126f378413aca4f6454053996129a8ef7b8619b9573411714a452e55a4b46"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1739,
+      "sha256": "51ccfb1cda14e5cc8bf8bd9153aa197c548984d9b0d974f44753fa6667064bb9"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 357,
+      "sha256": "9feebcadace155e701ec6b64deb18fe38ed566a28bfc8ca810bb0692f71a5bd0"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 124707,
+      "sha256": "d257d10d329c8d035e1001c58eaa6e146062b2f1b0c95a39912ef27fd017d423"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1803,
+      "sha256": "4ced5cba98f63b4c0d402d590822bf3d6e2e3bc33fb8bd6ea4a83840c0eca09f"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 4866,
+      "sha256": "efc40e610286b97f6b84158f33cc4ba016382016a6ab72cbe5520f798aec24ba"
+    }
+  ]
+}
