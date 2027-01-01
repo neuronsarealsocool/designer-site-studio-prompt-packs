@@ -1,0 +1,37 @@
+{
+  "title": "Drape Vector Atelier",
+  "snapshot_date": "2027-01-02",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1052,
+      "sha256": "dbcd3a199388487cd24f976d322777a12a4ecc781f9a50e16f40a30a5a76966a"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1723,
+      "sha256": "93fc6a695f6a308992c8132152f3ce054d66547f9ff4a6aacc5cd2d6575fdefb"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 311,
+      "sha256": "78006ccfee19d0f86355ae05a5ca401453cd6e1b252aa9e33bf3cee52e6487b2"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 105087,
+      "sha256": "b624a3e0714b715193974cc33a7fe4dac46d325ed0d8616e400f6f3458d3c19f"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1812,
+      "sha256": "d71696c115d719b0e01c0795152c0c248f35823e3429e1a72b35831f5feb1bfd"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5074,
+      "sha256": "fbd814ac7bd2fed4059af5fe770b2a412f9a138a86f357a77b695f98ff4cd61b"
+    }
+  ]
+}
