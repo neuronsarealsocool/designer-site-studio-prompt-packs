@@ -1,0 +1,37 @@
+{
+  "title": "Pocket Grove Club",
+  "snapshot_date": "2027-01-02",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1047,
+      "sha256": "a8329e8a096d156de82b6ad19bfbd076e71a69d2f040f0c6d60a35883b9f3c22"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1681,
+      "sha256": "a9ff0a11148ac8124a48ed68a714ca00b557f681d3d7c8b8c113f5437304802d"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 331,
+      "sha256": "b0d5573e822cd3c681e90aab4c05ec871de4f75b34c538269897fcd9779a5978"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 121585,
+      "sha256": "a0b885124e6f2b106cde6f404154732ec9a7121f32b20e402cea1f4553ce24a8"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2509,
+      "sha256": "4ce3ae162984665ee0493b59867f03f75e1a601c4c56eb4e06c50da15fce8556"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6346,
+      "sha256": "7d34833ba19f9ce9fc8228125ee8f261059d0f1351368e5d0632560e6541f9d0"
+    }
+  ]
+}
