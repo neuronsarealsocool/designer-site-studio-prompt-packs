@@ -1,0 +1,37 @@
+{
+  "title": "Moonlit Menagerie",
+  "snapshot_date": "2027-01-01",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1041,
+      "sha256": "181e6a5fc69b71e1e06dfa3ad1f49277e3eb186f284d0338fd52eaa18589b915"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1691,
+      "sha256": "72c2df98c41d3a86d6cf9ef8fa1b43c8c4996b13db4e4de67a77bf18765f0395"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 464,
+      "sha256": "de89bb731555fe830b4539b5895719635bf356d6a5d0cd75d37e173989750531"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 109361,
+      "sha256": "38259a352d7234d968f4b9ec21a56d9cbabc66e7af3ef4ff89c3dc657aca3f6e"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2024,
+      "sha256": "3c6c796a932bcf7ba025afbec90b03337fcbea7418cfd04a9ce45373427f0aa3"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6709,
+      "sha256": "900b41a022ab2b25b661185b8c3d57622f17eec879055f38dedf8585906eb78f"
+    }
+  ]
+}
