@@ -1,0 +1,37 @@
+{
+  "title": "Pantry Frame Studio",
+  "snapshot_date": "2027-01-03",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1064,
+      "sha256": "def1190aebd6771509f2573fbf66b66cd2de7c0ca938f939b5891b1537b156ee"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1731,
+      "sha256": "07ecbce67f0aa241b01516644f01acd29148cf245b9a3af0ea81210650c83bba"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 406,
+      "sha256": "65f0db6708e667d740405cdffcf16dcd1f54254e9e6afe0b240992e800a33446"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 152851,
+      "sha256": "b469bf1e2316c33699d5da52e27f6cf0d38132ee882bfb290d3c9dd4891d93e1"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2430,
+      "sha256": "ded88f7970e7b763a718a4188d085684c91e07dfd366175945854f5662de26b1"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6732,
+      "sha256": "7821ea38c6ec19325e89c5775c74ca28ce8b2a58a3d982848f9ca5212d6bf654"
+    }
+  ]
+}
