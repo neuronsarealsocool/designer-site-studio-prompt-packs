@@ -1,0 +1,37 @@
+{
+  "title": "Glyph Grove",
+  "snapshot_date": "2027-01-03",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1028,
+      "sha256": "0e103becfa6d2d46476599729ca95eca02e062b5d9e439b045bc3603d2a09a54"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1658,
+      "sha256": "a77edb124b8647928df73efb33a01e27e56438faae123e1acb7e8edf8a8c6b2e"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 347,
+      "sha256": "a7e6bb70459441dfe1004327a10aae6f37e8f5daa53571fba34ac66048ee83d3"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 110886,
+      "sha256": "ab7bade4bf5e18227fc6a0a42d0b1eaf0d7403c2488b569fab668e77ff5d889e"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 1922,
+      "sha256": "baee51ac2d2f9814495765d4eb0e3f508dd09543342f5a2463ed9cc570068e6b"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5114,
+      "sha256": "019bc9003d2f36db044b191e348241edc0eda5c24ed9d327f793dad10ca4f486"
+    }
+  ]
+}
