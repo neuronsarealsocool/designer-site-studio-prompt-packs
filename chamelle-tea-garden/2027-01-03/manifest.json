@@ -1,0 +1,37 @@
+{
+  "title": "Chamelle Tea Garden",
+  "snapshot_date": "2027-01-03",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1061,
+      "sha256": "741eff1b03f634d7f60cefeb14e01629f30ed490abded4cd080a72b4cd3ef009"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1735,
+      "sha256": "4692b1aff9f111c9b147f8b9e0c577d96bf36ecdfd0016e8e1d0a6b2c149e0c2"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 384,
+      "sha256": "9e14723c694452baee9fcb03b3b5eb2f7039904a046ad6be27ad2ccd33a75654"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 107905,
+      "sha256": "071a36379677a8b284873d521d25a85836319726aff2baaa53ec0c56deb26d29"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2286,
+      "sha256": "32a35a67d7a9517e8f0f05c8a51b9bf82746d013a6da163f8e8a1c769dd46100"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 6754,
+      "sha256": "d6628e0a379388d4328a6ebc2719da71f6f14498e7fe77381191cc9529b7bf58"
+    }
+  ]
+}
