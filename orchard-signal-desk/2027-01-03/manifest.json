@@ -1,0 +1,37 @@
+{
+  "title": "Orchard Signal Desk",
+  "snapshot_date": "2027-01-03",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1062,
+      "sha256": "50284606588cad2302c384fe6abb9261dc00158194a03f70a666716a7ab5321a"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1739,
+      "sha256": "5f987d76f4636c93efb023cfde7b9b78a0b8738c32d34a6ee65636bcf4c356a8"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 341,
+      "sha256": "ec430985151031e45d59877ae9515279a422e73329075a2e8e420d2836d16a03"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 109208,
+      "sha256": "5824cc2929907cf90cb18df6bd7d4544237a0f1656acc33606f38872b509523e"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2168,
+      "sha256": "6385f04698fa9db2d865b537450b2400a879cfd8ad54802c349fc138cf98995e"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 5612,
+      "sha256": "7eb375d824bd5323432e95c7e63ab87ee606608d2ffd264c117abd792720492f"
+    }
+  ]
+}
