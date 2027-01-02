@@ -1,0 +1,37 @@
+{
+  "title": "Curbline Drop Club",
+  "snapshot_date": "2027-01-03",
+  "kind": "Approved public working pack; original private archive retained separately",
+  "files": [
+    {
+      "path": "assets.json",
+      "bytes": 1061,
+      "sha256": "91b6b3997ab9f104ae6029c0fe6a56a2cf3a1487e5418e39e7c08f86387b3279"
+    },
+    {
+      "path": "catalog-entry.json",
+      "bytes": 1746,
+      "sha256": "83083b50b9834098c6f07540c06556990cf3faa84be2d8b08b7e9e5b6ce26a68"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 336,
+      "sha256": "ddaecd32b3e70b43fab2006cd14ae0be865604c7efcc4af942814e93e5427a7d"
+    },
+    {
+      "path": "preview.jpg",
+      "bytes": 127043,
+      "sha256": "c1f9db05eae8cbabf24a339a5c4ae99bd7977ef41d67610f3008863950f1b12f"
+    },
+    {
+      "path": "prompt.md",
+      "bytes": 2313,
+      "sha256": "da090c92e4974bf0fb8ae54e88f56f3662a62e51bbd054254876dec421d36478"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 8031,
+      "sha256": "6c2d2d017c2f30e268eb0165d3e5fef20bebfc8ea4ae50b08f1f20594e0fedee"
+    }
+  ]
+}
